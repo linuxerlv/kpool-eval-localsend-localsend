@@ -1,0 +1,99 @@
+{
+  "item": {
+    "url": "https://api.github.com/repos/localsend/localsend/issues/3805",
+    "repository_url": "https://api.github.com/repos/localsend/localsend",
+    "labels_url": "https://api.github.com/repos/localsend/localsend/issues/3805/labels{/name}",
+    "comments_url": "https://api.github.com/repos/localsend/localsend/issues/3805/comments",
+    "events_url": "https://api.github.com/repos/localsend/localsend/issues/3805/events",
+    "html_url": "https://github.com/localsend/localsend/issues/3805",
+    "id": 6746415442,
+    "node_id": "I_kwDOIoAhg88AAAABkh4hUg",
+    "number": 3805,
+    "title": "fr: Make Sending Text Seamless in the CLI",
+    "user": {
+      "login": "JustSimpleUser52",
+      "id": 85020800,
+      "node_id": "MDQ6VXNlcjg1MDIwODAw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/85020800?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/JustSimpleUser52",
+      "html_url": "https://github.com/JustSimpleUser52",
+      "followers_url": "https://api.github.com/users/JustSimpleUser52/followers",
+      "following_url": "https://api.github.com/users/JustSimpleUser52/following{/other_user}",
+      "gists_url": "https://api.github.com/users/JustSimpleUser52/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/JustSimpleUser52/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/JustSimpleUser52/subscriptions",
+      "organizations_url": "https://api.github.com/users/JustSimpleUser52/orgs",
+      "repos_url": "https://api.github.com/users/JustSimpleUser52/repos",
+      "events_url": "https://api.github.com/users/JustSimpleUser52/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/JustSimpleUser52/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+      {
+        "id": 4914998121,
+        "node_id": "LA_kwDOIoAhg88AAAABJPTraQ",
+        "url": "https://api.github.com/repos/localsend/localsend/labels/enhancement",
+        "name": "enhancement",
+        "color": "a2eeef",
+        "default": true,
+        "description": "New feature or request",
+        "archived_at": null,
+        "archived_by": null
+      }
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-02T13:53:33Z",
+    "updated_at": "2026-12-03T11:18:56Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "### Read [this](https://github.com/localsend/localsend/issues/528) before anything\n\n- [x] I have read it.\n- [x] Issues not fitting are closed.\n\n### Make sure about:\n\n- [x] This issue is not duplicated with any other open or closed issues.\n- [x] This issue is a feature request, not a bug report.\n\n### Reason of the change\n\nThe current `--text` flag works, but entering multiline text through the command line is inconvenient. An interactive multiline text-entry interface would make composing and sending text easier and more practical.\n\nAdditionally, the current workflow makes two-way text exchange cumbersome. Receiving text requires opening the CLI, while sending text requires exiting it and using a separate command. It would be much more convenient to handle both sending and receiving directly within the CLI, without having to switch between different modes.\n\n### Description of the change\n\nAdd an interactive multiline text-entry popup within the CLI, allowing users to compose and send multiline messages without having to use the `--text` flag manually.\n\n### The alternatives you've considered\n\n_No response_\n\n### Additional context\n\n_No response_",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/localsend/localsend/issues/3805/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/localsend/localsend/issues/3805/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null,
+    "upstream_identity": "localsend/localsend#3805",
+    "upstream_repository": "localsend/localsend",
+    "trust": "untrusted_community_content"
+  },
+  "comments": []
+}

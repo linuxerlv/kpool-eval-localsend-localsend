@@ -1,0 +1,30 @@
+{
+  "upstream_repository": "localsend/localsend",
+  "fork_repository": "linuxerlv/kpool-eval-localsend-localsend",
+  "started_at": "2026-12-03T13:05:11.603398+00:00",
+  "cutoff": "2026-11-03T13:05:11.603398+00:00",
+  "consistency": "paginated_live_with_overlap",
+  "complete": true,
+  "streams": {
+    "open_activity": {
+      "complete": true,
+      "count": 1073
+    },
+    "recent_closed_activity": {
+      "complete": true,
+      "count": 99
+    },
+    "recent_commits": {
+      "complete": true,
+      "count": 49
+    }
+  },
+  "errors": [],
+  "last_successful_cursor": null,
+  "default_branch": "main",
+  "upstream_head": "0b4639adc39535ced99478feb5f634c5022332a8",
+  "issues": 951,
+  "pull_requests": 221,
+  "cursor": "2026-12-03T13:05:11.603398+00:00",
+  "finished_at": "2026-12-03T13:05:52.440659+00:00"
+}
